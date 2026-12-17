@@ -1,0 +1,17 @@
+Authentication-Results: mx.example.co.uk; spf=pass; dkim=pass; dmarc=pass
+From: Accounts <accounts@supplier-invoices.com>
+To: finance@example.co.uk
+Subject: Invoice INV-20931
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/plain
+
+Please find attached the overdue invoice. Payment overdue.
+
+--b1
+Content-Type: text/html; name="INV-20931.pdf.html"
+Content-Disposition: attachment; filename="INV-20931.pdf.html"
+
+<html>...</html>
+--b1--

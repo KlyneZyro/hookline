@@ -1,0 +1,9 @@
+Return-Path: <bounces@send.lawsociety-news.org.uk>
+Authentication-Results: mx.example.co.uk; spf=pass smtp.mailfrom=send.lawsociety-news.org.uk; dkim=pass header.d=lawsociety-news.org.uk; dmarc=pass
+From: "Practice Updates" <updates@lawsociety-news.org.uk>
+To: partner@example.co.uk
+Subject: December practice note roundup
+Content-Type: text/html
+
+<p>This month: AML guidance changes and a new conveyancing protocol.</p>
+<p><a href="https://www.lawsociety-news.org.uk/notes/december">Read the roundup</a></p>
