@@ -1,0 +1,21 @@
+Return-Path: <bounce@mailer-relay.net>
+Authentication-Results: mx.example.co.uk;
+ spf=softfail smtp.mailfrom=mailer-relay.net;
+ dkim=none;
+ dmarc=fail header.from=harrowfield-legal.co.uk
+From: "Sarah Okafor" <sarah.okafor@harrowfield-legal.co.uk>
+Reply-To: <accounts@harrowfield-legai.com>
+To: payments@example.co.uk
+Subject: URGENT: updated bank details for completion funds
+Date: Tue, 15 Dec 2026 09:12:44 +0000
+
+Hi,
+
+Please note our client account has changed. Kindly use the new bank details
+below for today's completion. This is urgent and must be actioned immediately.
+
+Sort code: 20-00-00
+Account: 41234567
+
+Regards,
+Sarah

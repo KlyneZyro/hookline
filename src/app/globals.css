@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f3f0e8;
+  --color-panel: #fbfaf6;
+  --color-ink: #16181b;
+  --color-muted: #6b6a64;
+  --color-line: #d9d4c7;
+  --color-signal: #c8371d;
+  --color-caution: #b7791f;
+  --color-calm: #3f6b52;
+  --color-focus: #1d4ed8;
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+/* Visible keyboard focus everywhere. */
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.label {
+  font-family: var(--font-plex-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.field {
+  width: 100%;
+  border: 1px solid var(--color-line);
+  background: white;
+  border-radius: 4px;
+  padding: 0.55rem 0.7rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 4px;
+  padding: 0.5rem 0.9rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+.btn:hover { background: #2b2e33; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-ghost {
+  background: transparent;
+  color: var(--color-ink);
+  border: 1px solid var(--color-line);
+}
+.btn-ghost:hover { background: var(--color-panel); }
+
+/* Scanline rule used as a section divider. */
+.rule {
+  height: 6px;
+  background: repeating-linear-gradient(90deg, var(--color-ink) 0 2px, transparent 2px 6px);
+  opacity: 0.18;
+}
